@@ -213,21 +213,20 @@ const wc=()=>{foot(-.19,.19,0,.66,.08);const z=-.05;B('ceramic',-.18,.18,0,.17,z
 const mirror=(w,h,z)=>{B('dark',-w/2,w/2,0,.018,z,z+h,.006);B('mirror',-w/2+.01,w/2-.01,.012,.021,z+.01,z+h-.01)};
 
 // Living room
-B('rug',5.35,7.75,1.76,3.4,0,.014,.006);at(8.68,2.28,90,()=>sofa(2.3));
-{const x=6.72,y=2.56;C('oak',x,y,.33,.365,.44,.44,56);for(let i=0;i<3;i++){const a=i*2.094+.4;leg('oak',x+Math.cos(a)*.36,y+Math.sin(a)*.36,.014,x+Math.cos(a)*.27,y+Math.sin(a)*.27,.34,.018)}solid(x-.36,x+.36,y-.36,y+.36);blob(x-.4,x+.4,y-.4,y+.4,.1,.018);C('ceramic',x+.1,y+.1,.365,.45,.05,.07);B('bookA',x-.25,x-.03,y-.15,y+.01,.365,.39);B('bookB',x-.23,x-.05,y-.14,y,.39,.41)}
+B('rug',5.35,7.75,1.85,3.55,0,.014,.006);at(8.68,2.88,90,()=>sofa(2.1));
+{const x=6.55,y=2.72;C('oak',x,y,.33,.365,.44,.44,56);for(let i=0;i<3;i++){const a=i*2.094+.4;leg('oak',x+Math.cos(a)*.36,y+Math.sin(a)*.36,.014,x+Math.cos(a)*.27,y+Math.sin(a)*.27,.34,.018)}solid(x-.36,x+.36,y-.36,y+.36);blob(x-.4,x+.4,y-.4,y+.4,.1,.018);C('ceramic',x+.1,y+.1,.365,.45,.05,.07);B('bookA',x-.25,x-.03,y-.15,y+.01,.365,.39);B('bookB',x-.23,x-.05,y-.14,y,.39,.41)}
 at(3.3,2.5,-90,()=>{B('oak',-.95,.95,0,.02,.0,H-.002);for(let i=0;i<48;i++)B('oak',-.95+i*.0396,-.93+i*.0396,.02,.034,.0,H-.002);foot(-.92,.92,0,.42);B('white',-.92,.92,.034,.4,.2,.5,.008);for(let i=1;i<3;i++)B('dark',-.92+i*.613-.0015,-.92+i*.613+.0015,.399,.4015,.21,.49);B('screen',-.62,.62,.05,.085,.75,1.46,.008);B('dark',-.3,.3,.1,.17,.5,.55,.02)});plant(3.52,3.27,.24,.5,.07);
 at(3.3,1.08,-90,()=>{foot(-.37,.37,0,.34);B('white',-.37,.37,0,.33,.12,1.02,.006);B('oak',-.375,.375,0,.34,1.02,1.045,.004);B('dark',-.0015,.0015,.329,.3315,.13,1.01);C('clay',.18,.17,1.045,1.065,.11,.13);});
-at(5.4,1.22,-25,()=>{solid(-.3,.3,-.3,.3);blob(-.32,.32,-.32,.32,.1,.018);P('grey',uvs(rbox(.62,.13,.6,.06),'grey',.6,.13,.6),0,.02,.4,.08);P('grey',uvs(rbox(.62,.56,.12,.058),'grey',.6,.56,.12),0,-.3,.67,-.28);for(const s of[-1,1]){leg('oak',s*.32,-.26,.01,s*.32,-.2,.56,.016);leg('oak',s*.32,.3,.01,s*.32,.26,.56,.016);B('oak',s*.32-.02,s*.32+.02,-.3,.3,.555,.58,.008)}});
-C('dark',8.4,.98,0,.02,.13);C('dark',8.4,.98,0,1.45,.01);C('shade',8.4,.98,1.38,1.66,.19,.15);solid(8.28,8.52,.86,1.05);
+at(5.72,1.24,-25,()=>{solid(-.3,.3,-.3,.3);blob(-.32,.32,-.32,.32,.1,.018);P('grey',uvs(rbox(.62,.13,.6,.06),'grey',.6,.13,.6),0,.02,.4,.08);P('grey',uvs(rbox(.62,.56,.12,.058),'grey',.6,.56,.12),0,-.3,.67,-.28);for(const s of[-1,1]){leg('oak',s*.32,-.26,.01,s*.32,-.2,.56,.016);leg('oak',s*.32,.3,.01,s*.32,.26,.56,.016);B('oak',s*.32-.02,s*.32+.02,-.3,.3,.555,.58,.008)}});
+
 curtains(4.98+.06,8.12,.74,.8);
-// dog's toilet pen by the window: open doorway, lift-out tray with a grid, bin and spray beside it
-{const x0=6.3,x1=7.5,y0=.83,y1=1.63,h=.75;solid(x0-.02,x1+.02,y0-.02,y1+.02);blob(x0,x1,y0,y1,.08);
-B('white',x0+.03,x1-.03,y0+.03,y1-.03,.006,.022);for(const q of[[x0+.03,x1-.03,y0+.03,y0+.05],[x0+.03,x1-.03,y1-.05,y1-.03],[x0+.03,x0+.05,y0+.05,y1-.05],[x1-.05,x1-.03,y0+.05,y1-.05]])B('white',...q,.022,.05,.004);
-B('glassy',x0+.07,x1-.07,y0+.07,y1-.07,.022,.027);for(let i=1;i<31;i++)B('grey',x0+.05+i*.0355,x0+.056+i*.0355,y0+.05,y1-.05,.038,.043);for(let i=1;i<20;i++)B('grey',x0+.05,x1-.05,y0+.05+i*.0357,y0+.056+i*.0357,.038,.043);
-const bar=(x,y)=>C('dark',x,y,.03,h,.0035,.0035,8);for(let i=0;i<=24;i++){const x=x0+i*.05;bar(x,y0);if(x<6.34||x>6.91)bar(x,y1)}for(let i=1;i<16;i++){bar(x0,y0+i*.05);bar(x1,y0+i*.05)}
-for(const z of[.03,h])for(const q of[[x0,x1,y0-.007,y0+.007],[x0-.007,x0+.007,y0,y1],[x1-.007,x1+.007,y0,y1],...(z>.1?[[x0,x1,y1-.007,y1+.007]]:[[6.9,x1,y1-.007,y1+.007]])])B('oak',q[0]-.004,q[1]+.004,q[2]-.004,q[3]+.004,z-.012,z+.012,.004);
-for(const x of[x0,x1])for(const y of[y0,y1])B('oak',x-.014,x+.014,y-.014,y+.014,0,h+.02,.004);for(const x of[6.34,6.9])B('oak',x-.009,x+.009,y1-.009,y1+.009,0,h,.003);
-C('white',7.64,.96,0,.36,.09,.1);C('oak',7.64,.96,.36,.38,.102);C('clay',7.61,1.13,0,.16,.03);C('dark',7.61,1.13,.16,.2,.013);solid(7.54,7.74,.86,1.16)}
+// dog's toilet, disguised as an oak sideboard in the corner by the sofa: way in at the end, lift-out tray inside, slatted front for air
+{const x0=7.48,x1=8.69,y0=.82,y1=1.64,h=1;solid(x0,x1,y0,y1);blob(x0,x1,y0,y1,.12);
+B('oak',x0-.012,x1,y0-.005,y1+.012,h,h+.028,.005);B('oak',x0,x1,y0,y0+.015,0,h);for(const z of[[0,.05],[h-.05,h]])B('oak',x0,x1,y1-.022,y1,...z);for(let i=0;i<27;i++)B('oak',x0+.004+i*.0454,x0+.026+i*.0454,y1-.02,y1-.002,.05,h-.05);
+const S=new T.Shape(),w=(y1-y0)/2,a=.29;S.moveTo(-w,0);S.lineTo(-w,h);S.lineTo(w,h);S.lineTo(w,0);S.lineTo(a,0);S.lineTo(a,.64);S.absarc(0,.64,a,0,Math.PI,false);S.lineTo(-a,0);S.closePath();const g=new T.ExtrudeGeometry(S,{depth:.02,bevelEnabled:false,curveSegments:32});uvs(g,'oak',2*w,h,.02);g.rotateY(-Math.PI/2);P('oak',g,x0+.02,(y0+y1)/2,0);
+B('white',x0+.05,x1-.02,y0+.03,y1-.04,.006,.022);for(const q of[[x0+.05,x1-.02,y0+.03,y0+.05],[x0+.05,x1-.02,y1-.06,y1-.04],[x0+.05,x0+.07,y0+.05,y1-.06],[x1-.04,x1-.02,y0+.05,y1-.06]])B('white',...q,.022,.05,.004);B('glassy',x0+.08,x1-.05,y0+.06,y1-.07,.022,.027);
+for(let i=1;i<31;i++)B('grey',x0+.07+i*.0355,x0+.076+i*.0355,y0+.05,y1-.06,.038,.043);for(let i=1;i<20;i++)B('grey',x0+.07,x1-.04,y0+.05+i*.0355,y0+.056+i*.0355,.038,.043);
+B('glow',x0+.08,x1-.06,y0+.03,y0+.04,h-.012,h-.005);lamp(8.42,1.2,h+.028);C('clay',7.75,1.15,h+.028,h+.2,.055,.035);books(7.95,1.05,h+.028,6);C('white',7.33,.93,0,.36,.09,.1);C('oak',7.33,.93,.36,.38,.102);solid(7.23,7.44,.83,1.03)}
 // bed house, big enough for him to stretch out
 at(6.33,4.575,180,()=>{const w=.575,d=.78,h=.98;foot(-w,w,0,d);for(const x of[-w,w-.02])B('oak',x,x+.02,0,d-.02,0,h);B('oak',-w-.01,w+.01,0,d+.01,h,h+.025,.004);B('linen',-w+.02,w-.02,0,.012,0,h);B('glow',-w+.06,w-.06,.03,.04,h-.012,h-.005);
 const S=new T.Shape(),a=.475;S.moveTo(-w,0);S.lineTo(-a,0);S.lineTo(-a,.42);S.absarc(0,.42,a,Math.PI,0,true);S.lineTo(a,0);S.lineTo(w,0);S.lineTo(w,h);S.lineTo(-w,h);S.closePath();const g=new T.ExtrudeGeometry(S,{depth:.02,bevelEnabled:false,curveSegments:36});uvs(g,'oak',1.15,h,.02);g.rotateY(Math.PI);P('oak',g,0,d,0);
@@ -237,7 +236,7 @@ at(5.3,4.575,180,()=>{foot(-.4,.4,0,.45);B('oak',-.4,.4,0,.43,.06,.36);B('dark',
 for(const[a,b]of[[-.398,-.002],[.002,.398]])B('oak',a,b,.43,.45,.065,.356,.003);B('oak',-.398,.398,.43,.45,.562,.747,.003);B('dark',-.08,.08,.45,.458,.69,.7);for(const x of[-.05,.038])B('dark',x,x+.012,.45,.458,.16,.3);
 layer='tray|';B('oak',-.375,.375,.02,.43,.365,.38);B('oak',-.398,.398,.43,.45,.362,.558,.003);B('stone',-.35,.35,.05,.41,.38,.44);for(const[x,m]of[[-.17,'clay'],[.17,'glassy']]){C('steel',x,.23,.42,.475,.12,.13);C(m,x,.23,.462,.466,.115)}layer='';lamp(.26,.2,.775)});
 at(5.3,4.575,180,()=>{B('oak',-.6,.6,0,.02,1.38,1.46,.004);for(const x of[-.45,-.15,.15,.45])B('dark',x-.008,x+.008,.02,.06,1.41,1.426);P('clay',new T.TorusGeometry(.1,.007,8,40).scale(1,1.6,1),.15,.05,1.25);B('clay',.142,.158,.043,.051,.86,1.09);B('bed',-.53,-.37,.022,.055,.98,1.43,.01);P('grey',new T.TorusGeometry(.07,.014,8,32),-.15,.045,1.34);});
-at(8.7,2.28,90,()=>{B('oak',-.62,.62,0,.02,1.15,1.95,.004);B('bed',-.6,.6,.018,.023,1.17,1.93);P('clay',new T.CircleGeometry(.2,48).rotateY(Math.PI),.18,.025,1.62);B('grey',-.45,.05,.022,.026,1.3,1.55);B('dark',-.45,.45,.022,.0265,1.285,1.292)});plant(4.55,4.33,.62,0,.13);
+at(8.7,2.88,90,()=>{B('oak',-.62,.62,0,.02,1.15,1.95,.004);B('bed',-.6,.6,.018,.023,1.17,1.93);P('clay',new T.CircleGeometry(.2,48).rotateY(Math.PI),.18,.025,1.62);B('grey',-.45,.05,.022,.026,1.3,1.55);B('dark',-.45,.45,.022,.0265,1.285,1.292)});plant(4.55,4.33,.62,0,.13);
 
 // Main bedroom
 B('rug',1.15,2.55,5.5,7.35,0,.012,.005);at(.1,6.42,-90,()=>bedF(1.6,2.02));at(.1,5.3,-90,()=>stand());at(.1,7.54,-90,()=>stand());at(1.12,3.987,0,()=>wardrobe(2.04,.6,4));at(.1,6.42,-90,()=>{at(-.36,0,0,()=>art(.5,.66,1.4,0));at(.36,0,0,()=>art(.5,.66,1.4,1))});
@@ -352,12 +351,12 @@ const push=()=>{for(let k=0;k<6;k++){let any=false;for(const s of solids){const 
 const walk=(dx,dy)=>{const n=Math.max(1,Math.ceil(Math.hypot(dx,dy)/.04));for(let i=0;i<n;i++){const ox=me.x,oy=me.y;me.x+=dx/n;me.y+=dy/n;push();if(hit(me.x,me.y)||roomAt(me.x,me.y)<0){me.x=ox;me.y=oy;return}}};
 const setBed=v=>{bedMode=v;const i=solids.indexOf(tableBox);if(v==2&&i<0)solids.push(tableBox);if(v!=2&&i>=0)solids.splice(i,1);if(v==2&&me.x<3.98&&me.y>5.5&&me.y<7.85){me.x=3.72;me.y=5.5;push()}label()};
 // Kitchen: 0 tidy, 1 table out for a meal. Dog corner: 0 resting, 1 bowls out
-let kMode=0,dMode=0,kt=0,kd=0,dw=0,dv=0;const ROUTE=[[6.33,4.2],[6.2,3.3],[5.3,3.12],[5.75,2.75],[6.0,2.15],[6.6,1.88],[6.72,1.23]],RL=[0];for(let i=1;i<ROUTE.length;i++)RL.push(RL[i-1]+Math.hypot(ROUTE[i][0]-ROUTE[i-1][0],ROUTE[i][1]-ROUTE[i-1][1]));let dyaw=-Math.PI/2;const kBox=[[6.7,7.17,7.13,8.74],[7.09,7.52,7.29,7.71],[7.09,7.52,8.09,8.51]],dBox=[[4.9,5.7,3.72,4.13]];
+let kMode=0,dMode=0,kt=0,kd=0,dw=0,dv=0;const ROUTE=[[6.33,4.2],[6.2,3.3],[5.3,3.12],[5.72,2.6],[6.05,2.0],[7.0,1.23],[8.02,1.23]],RL=[0];for(let i=1;i<ROUTE.length;i++)RL.push(RL[i-1]+Math.hypot(ROUTE[i][0]-ROUTE[i-1][0],ROUTE[i][1]-ROUTE[i-1][1]));let dyaw=-Math.PI/2;const kBox=[[6.7,7.17,7.13,8.74],[7.09,7.52,7.29,7.71],[7.09,7.52,8.09,8.51]],dBox=[[4.9,5.7,3.72,4.13]];
 const swap=(q,on)=>{for(const b of q){const i=solids.indexOf(b);if(on&&i<0)solids.push(b);if(!on&&i>=0)solids.splice(i,1)}};
 const setK=v=>{kMode=v;swap(kBox,v);if(v&&me.x<7.75&&me.y>6.9&&me.y<8.95)me.x=7.82;push();label()};
 const setD=v=>{dMode=v;swap(dBox,v==1);if(v==1&&me.x>4.5&&me.x<6.1&&me.y>2.6)me.y=2.5;push();label()};
 // which button to offer: the bed, the table, or the dog when you stand near its corner
-const near=()=>top?'':shown==2?'bed':shown==4?'table':shown==0&&(Math.hypot(me.x-5.75,me.y-3.4)<1.4||Math.hypot(me.x-6.7,me.y-1.9)<1.4)?'dog':'';let act='';
+const near=()=>top?'':shown==2?'bed':shown==4?'table':shown==0&&(Math.hypot(me.x-5.75,me.y-3.4)<1.4||Math.hypot(me.x-7.0,me.y-1.75)<1.3)?'dog':'';let act='';
 const label=()=>{$('bed').textContent=act=='table'?['Pull out the table','Put the table away'][kMode]:act=='dog'?['Feed the dog','Take him to his toilet','Back to his bed'][dMode]:['Raise the bed','Open the storage','Lay it flat'][bedMode]};
 const joy={x:0,y:0},keys={};let vx=0,vy=0,top=false,mix=0;
 const knob=$('knob'),stick=$('stick');let jid=null;
@@ -397,7 +396,7 @@ const step=dt=>{if(innerWidth&&(innerWidth!==W||innerHeight!==Hh))size();
  // the dog walks a fixed route: den, bowls, round the coffee table, toilet pen
  {const goal=dMode==1?(kd==1||dw>RL[2]?RL[2]:dw):dMode==2?RL[6]:0,was=dw,d=goal-dw;dw=calm?goal:Math.abs(d)<.9*dt?goal:dw+Math.sign(d)*.9*dt;const go=dw!==was&&!calm;let k=1;while(k<6&&RL[k]<dw)k++;const A=ROUTE[k-1],B2=ROUTE[k],f=(dw-RL[k-1])/(RL[k]-RL[k-1]),x=A[0]+(B2[0]-A[0])*f,y=A[1]+(B2[1]-A[1])*f,sg=Math.sign(d)||1;
  const face=go?Math.atan2((B2[1]-A[1])*sg,(B2[0]-A[0])*sg):dw==0?Math.PI:dw==RL[6]?0:Math.PI/2,turn=Math.atan2(Math.sin(face-dyaw),Math.cos(face-dyaw));dyaw+=calm?turn:turn*Math.min(1,dt*9);clock+=dt;
- const up=dw<.5?-.235*(1-dw/.5):y<1.6?.04:0;dog.position.set(x,up+(go?Math.abs(Math.sin(clock*14))*.012:0),-y);dog.rotation.y=dyaw;dog.rotation.z=dw==RL[2]&&!go?-.16:0;tail.rotation.x=Math.sin(clock*(dw>0?16:5))*(calm?0:dw>0?.6:.25)}}
+ const up=dw<.5?-.235*(1-dw/.5):x>7.5?.04:0;dog.position.set(x,up+(go?Math.abs(Math.sin(clock*14))*.012:0),-y);dog.rotation.y=dyaw;dog.rotation.z=dw==RL[2]&&!go?-.16:0;tail.rotation.x=Math.sin(clock*(dw>0?16:5))*(calm?0:dw>0?.6:.25)}}
  mix=calm?+top:Math.max(0,Math.min(1,mix+(top?dt:-dt)/.8));const e=mix*mix*(3-2*mix),up=mix>.02;
  if(up!==wasTop){wasTop=up;ceil.visible=!up;caps.visible=up;sky.visible=town.visible=!up;scene.background=up?new T.Color(0xe9e4da):null;R.shadowMap.needsUpdate=true}
  const inF=Math.max(62,Math.min(86,2*Math.atan(Math.tan(33*Math.PI/180)/cam.aspect)*57.3)),tf=26,th=Math.tan(tf/2/57.3),dist=Math.max(7.1/th/Math.min(1,(Hh-90)/Hh),5.1/(th*cam.aspect));
